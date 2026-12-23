@@ -1,0 +1,123 @@
+/* Parléo — home dashboard (mobile reference layout) */
+.hm{padding:0 0 8px;display:flex;flex-direction:column;gap:18px}
+.hm > *{margin:0}
+
+/* greeting row */
+.hm-top{display:flex;align-items:center;gap:12px;padding:6px 2px 0}
+.hm-ava{width:46px;height:46px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(150deg,#1749D8,#0B2E8F);color:#fff;font-weight:900;font-size:18px;
+  box-shadow:0 10px 22px rgba(23,73,216,.28);letter-spacing:.5px}
+.hm-hi{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+.hm-hi b{font-size:16px;font-weight:900;color:#101D3A;line-height:1.3}
+.hm-hi span{font-size:12px;color:#6B7A99;font-weight:600}
+.hm-bell{width:38px;height:38px;border-radius:14px;display:grid;place-items:center;flex:0 0 auto;
+  background:#fff;border:1px solid #E6EDFB;color:#1749D8;box-shadow:0 6px 18px rgba(16,29,58,.06)}
+.hm-bell svg{width:19px;height:19px}
+
+/* level card */
+.hm-level{display:flex;align-items:center;gap:14px;background:linear-gradient(180deg,#fff,rgba(255,255,255,.9));
+  border:1px solid rgba(255,255,255,.9);border-radius:22px;padding:16px 16px;box-shadow:0 10px 28px rgba(16,29,58,.08)}
+.hm-level-t{flex:1 1 auto;display:flex;flex-direction:column;gap:1px}
+.hm-level-t small{font-size:11.5px;color:#6B7A99;font-weight:700}
+.hm-level-t b{font-size:22px;font-weight:900;color:#101D3A;line-height:1.2}
+.hm-level-t span{font-size:11.5px;color:#6B7A99;font-weight:700}
+.hm-cup{width:42px;height:42px;border-radius:14px;flex:0 0 auto;display:grid;place-items:center;
+  background:#FFF4E2;color:#F2820B}
+.hm-cup svg{width:22px;height:22px}
+
+/* banner */
+.hm-banner{min-height:158px}
+.hm-banner h3{font-size:19px !important}
+
+/* sections */
+.hm-sec h2{font-size:16px;font-weight:900;color:#101D3A;margin:0 0 12px;padding:0 2px}
+.hm-sec{display:block}
+
+/* offer card */
+.hm-offer{position:relative;border-radius:24px;padding:20px;color:#fff;overflow:hidden;
+  background:linear-gradient(150deg,#1749D8 0%,#0B2E8F 100%);
+  box-shadow:0 18px 38px rgba(11,46,143,.3);display:flex;flex-direction:column;gap:8px}
+.hm-offer::after{content:'';position:absolute;inset-inline-end:-60px;top:-70px;width:200px;height:200px;
+  background:radial-gradient(circle,rgba(255,255,255,.2),transparent 65%);border-radius:50%}
+.hm-offer-tag{align-self:flex-start;background:rgba(255,255,255,.18);color:#fff;font-size:11px;font-weight:900;
+  padding:5px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.3)}
+.hm-offer-price{font-size:30px;font-weight:900;color:#fff;line-height:1.1}
+.hm-offer-price small{font-size:14px;font-weight:800;opacity:.9}
+.hm-offer p{font-size:12.5px;color:rgba(255,255,255,.9) !important;font-weight:600;line-height:1.6;margin:0}
+.hm-offer-btn{align-self:flex-start;margin-top:4px;background:#fff !important;color:#1749D8 !important;
+  -webkit-text-fill-color:#1749D8 !important;font-weight:900;font-size:13px;
+  padding:11px 22px;border-radius:12px;text-decoration:none;box-shadow:0 10px 22px rgba(8,20,60,.22)}
+
+/* footer */
+.hm-foot{border-top:1px solid #E6EDFB;margin-top:8px;padding:18px 0 6px;display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center}
+.hm-brand{font-weight:900;letter-spacing:2px;color:#101D3A;font-size:14px}
+.hm-foot p{font-size:11.5px;color:#6B7A99;margin:0;line-height:1.6}
+.hm-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.hm-links a{font-size:11.5px;color:#6B7A99;text-decoration:none;font-weight:700}
+.hm-legal{max-width:330px}
+.hm-legal-latin{direction:ltr;letter-spacing:1px;font-size:11px !important;opacity:.75}
+
+@media (min-width:768px){
+  .hm{gap:22px}
+  .ds-grid{grid-template-columns:repeat(8,1fr)}
+  .hm-level{padding:20px}
+  .hm-hi b{font-size:18px}
+}
+
+/* ===== 3D glossy section icons (reference model) ===== */
+.hm .ds-ico{position:relative;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;
+  box-shadow:0 10px 20px rgba(15,23,42,.18),inset 0 1px 0 rgba(255,255,255,.55),inset 0 -6px 12px rgba(0,0,0,.12);
+  border:0;overflow:visible}
+.hm .ds-ico::before{content:"";position:absolute;inset:0;border-radius:18px;
+  background:linear-gradient(180deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,.16) 38%,rgba(255,255,255,0) 62%);pointer-events:none}
+.hm .ds-ico svg{width:27px;height:27px;color:#fff;stroke-width:2.1;filter:drop-shadow(0 1px 1px rgba(0,0,0,.22))}
+.hm .ds-ico.b{background:linear-gradient(160deg,#4f8bff,#1749D8)}
+.hm .ds-ico.o{background:linear-gradient(160deg,#ffcb4d,#f5a300)}
+.hm .ds-ico.g{background:linear-gradient(160deg,#5fe0a3,#0fa968)}
+.hm .ds-ico.p{background:linear-gradient(160deg,#a97cff,#6a2fd8)}
+.hm .ds-ico.t{background:linear-gradient(160deg,#5ed8f5,#0fa6cf)}
+.hm .ds-ico.r{background:linear-gradient(160deg,#ff8a8a,#e03131)}
+.hm .ds-ico i.ds-new{position:absolute;top:-7px;inset-inline-start:-7px;font-style:normal;font-size:9.5px;font-weight:800;
+  color:#fff;background:linear-gradient(180deg,#2bd47d,#12a75c);padding:2px 6px;border-radius:9px;box-shadow:0 4px 10px rgba(18,167,92,.4)}
+.hm .ds-ico i.ds-new.soon{background:linear-gradient(180deg,#ffb340,#f08a00);box-shadow:0 4px 10px rgba(240,138,0,.4)}
+
+/* french flag inline */
+.hm .hm-flag{width:20px;height:14px;border-radius:3px;vertical-align:-1px;margin-inline-end:5px;box-shadow:0 1px 3px rgba(15,23,42,.18)}
+.hm-banner h3 .hm-flag{width:24px;height:17px;margin-inline-end:7px}
+
+/* recommended badge on the hero CTA */
+.hm .ds-banner-btn{position:relative}
+.hm .rec-badge{position:absolute;top:-11px;inset-inline-end:-6px;background:linear-gradient(180deg,#ffe08a,#ffbe2e);color:#5a3b00;
+  font-size:9.5px;font-weight:900;padding:2px 7px;border-radius:9px;box-shadow:0 4px 10px rgba(255,190,46,.45)}
+
+/* real eiffel photo in the hero */
+.hm .hm-banner{background-image:linear-gradient(100deg,rgba(10,32,96,.94) 0%,rgba(12,44,130,.82) 45%,rgba(12,44,130,.45) 100%),url('/img/pex-35666782.webp') !important;
+  background-size:cover !important;background-position:center 60% !important}
+
+/* 3D trophy */
+.hm .hm-cup.cup3d{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(160deg,#fff3c4,#ffd45e);box-shadow:0 8px 16px rgba(240,180,0,.28),inset 0 1px 0 #fff}
+.hm .hm-cup.cup3d svg{width:24px;height:24px;color:#b8791a;stroke-width:2}
+
+/* dotted progress ring */
+.hm .ds-ring{background:none !important;position:relative}
+.hm .ds-ring::before{content:"";position:absolute;inset:-2px;border-radius:50%;
+  background:repeating-conic-gradient(from 0deg,#c9d8f8 0deg 2.6deg,transparent 2.6deg 5.2deg);
+  -webkit-mask:radial-gradient(circle,transparent 62%,#000 63%);mask:radial-gradient(circle,transparent 62%,#000 63%)}
+.hm .ds-ring::after{content:"";position:absolute;inset:6px;border-radius:50%;background:#fff}
+.hm .ds-ring span{position:relative;z-index:2}
+
+/* --- "recommended" tag: small pill above the CTA, clear of the border --- */
+.hm .ds-banner-btn{position:relative;margin-top:18px}
+.hm .rec-badge{position:absolute;top:-13px;inset-inline-end:12px;z-index:2;
+  background:linear-gradient(180deg,#ffe08a,#ffbe2e);color:#5a3b00;
+  font-size:10px;font-weight:900;line-height:1;padding:4px 9px;border-radius:99px;
+  box-shadow:0 4px 10px rgba(255,190,46,.45);white-space:nowrap}
+
+/* lite mode (?lite=1): no photo backgrounds, plain gradient — for slow connections */
+.pleo-lite .hm-banner{background-image:linear-gradient(140deg,#0b2e8f 0%,#1749D8 60%,#2f66ff 100%) !important}
+.pleo-lite .ds-course-img{background-image:linear-gradient(140deg,#1749D8,#2f66ff) !important}
+
+/* hero photo: smallest file that fits the screen */
+@media (max-width:430px){ .hm .hm-banner{background-image:linear-gradient(100deg,rgba(10,32,96,.94) 0%,rgba(12,44,130,.82) 45%,rgba(12,44,130,.45) 100%),url('/img/pex-35666782-400.webp')} }
+@media (min-width:431px) and (max-width:900px){ .hm .hm-banner{background-image:linear-gradient(100deg,rgba(10,32,96,.94) 0%,rgba(12,44,130,.82) 45%,rgba(12,44,130,.45) 100%),url('/img/pex-35666782-800.webp')} }

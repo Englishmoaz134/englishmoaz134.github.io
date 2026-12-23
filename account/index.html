@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="robots" content="noindex,nofollow" />
+<title>حسابي · Parléo</title>
+<style>
+:root{--bg:#ffffff;--card:#ffffff;--line:#e3e8ef;--ink:#0f172a;--muted:#52627a;--em:#2563eb;--red:#dc2626}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.7;-webkit-text-size-adjust:100%}
+header{padding:16px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:max(16px,env(safe-area-inset-top))}
+.brand{white-space:nowrap;font-weight:800;letter-spacing:2px;font-size:14px}
+.brand span{color:var(--em)}
+.back{color:#2563eb;text-decoration:none;font-size:14px}
+main{padding:16px;max-width:720px;margin:0 auto;padding-bottom:max(28px,env(safe-area-inset-bottom))}
+h1{font-size:22px;margin:8px 0 4px}
+p.sub{color:var(--muted);font-size:14px;margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+label{display:block;font-size:13px;color:var(--muted);margin:12px 0 6px}
+input{width:100%;background:#ffffff;border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--ink);font-size:16px;font-family:inherit}
+input:focus{outline:2px solid #dbeafe;outline-offset:1px}
+input[readonly]{color:var(--muted);background:#ffffff}
+button{background:var(--em);color:#fff;border:0;border-radius:10px;padding:13px 16px;font-weight:700;font-size:15px;margin-top:14px;width:100%;cursor:pointer;font-family:inherit}
+button[disabled]{opacity:.6}
+button.ghost{background:#ffffff;color:var(--ink);border:1px solid var(--line)}
+.msg{margin-top:10px;font-size:14px;min-height:20px}
+.msg.bad{color:var(--red)}
+.msg.ok{color:#2563eb}
+.hint{color:var(--muted);font-size:12px;margin-top:6px}
+a{color:#2563eb}
+</style>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#1749D8" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Parléo" />
+    <meta name="application-name" content="Parléo" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon-180-cb997e4f.png" />
+  <style>.fr-mnav-scroll::-webkit-scrollbar{display:none;height:0}</style><meta name="pleo-build" content="0eeed4034a"><link rel="stylesheet" href="/assets/design.css?v=0eeed4034a"><script src="/ds.js?v=0eeed4034a" defer></script>
+</head>
+<body style="padding-bottom:110px">
+<div id="pleo-demo" dir="rtl" style="position:fixed;top:8px;left:8px;z-index:2147483647;background:#0f172a;color:#fff;font:900 10.5px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;padding:5px 10px;border-radius:99px;box-shadow:0 6px 16px rgba(0,0,0,.28);opacity:.92">نسخة عرض — بدون تسجيل دخول</div>
+
+<header>
+  <div class="brand" style="display:inline-flex;align-items:center;gap:8px"><svg width="26" height="26" viewBox="0 0 48 48" aria-hidden="true" style="flex:0 0 auto"><rect x="7.7" y="17.5" width="5.6" height="13" rx="3.08" fill="rgba(37,99,235,0.38)"/><rect x="16.7" y="13" width="5.6" height="22" rx="3.08" fill="#2563eb"/><rect x="25.7" y="15.5" width="5.6" height="17" rx="3.08" fill="rgba(37,99,235,0.38)"/><rect x="34.7" y="10" width="5.6" height="28" rx="3.08" fill="#2563eb"/></svg><span style="color:#0f172a;white-space:nowrap">PARL<span>É</span>O</span></div>
+  <a class="back" href="/">&#8250; الرئيسية</a>
+</header>
+<div class="fr-mnav12 fr-mnav-strip" style="position:sticky;top:0;z-index:40"><nav aria-label="أقسام المنصة" style="display:flex;flex-wrap:nowrap;gap:12px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;scrollbar-width:none;-ms-overflow-style:none;padding:8px 12px;background:rgba(15,23,42,0.04);border-bottom:1px solid #dbeafe;box-sizing:border-box" id="pleoStrip"><a href="/" style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid #dbeafe;background:#ffffff;color:#475569;text-decoration:none;font-size:11.5px;font-weight:700;line-height:1.15;white-space:nowrap;box-sizing:border-box;scroll-snap-align:center">الرئيسية</a><a href="/progress" style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid #dbeafe;background:#ffffff;color:#475569;text-decoration:none;font-size:11.5px;font-weight:700;line-height:1.15;white-space:nowrap;box-sizing:border-box;scroll-snap-align:center">تقدّمي</a><a href="/account" aria-current="page" style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid #dbeafe;background:#ffffff;color:#475569;text-decoration:none;font-size:11.5px;font-weight:700;line-height:1.15;white-space:nowrap;box-sizing:border-box;scroll-snap-align:center;background:#2563eb;border-color:#2563eb;color:#fff">حسابي</a><a href="/course" style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid #dbeafe;background:#ffffff;color:#475569;text-decoration:none;font-size:11.5px;font-weight:700;line-height:1.15;white-space:nowrap;box-sizing:border-box;scroll-snap-align:center">الكورس</a><a href="/videos" style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid #dbeafe;background:#ffffff;color:#475569;text-decoration:none;font-size:11.5px;font-weight:700;line-height:1.15;white-space:nowrap;box-sizing:border-box;scroll-snap-align:center">الفيديوهات</a><a href="/tests" style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid #dbeafe;background:#ffffff;color:#475569;text-decoration:none;font-size:11.5px;font-weight:700;line-height:1.15;white-space:nowrap;box-sizing:border-box;scroll-snap-align:center">الاختبارات</a><a href="/reading" style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid #dbeafe;background:#ffffff;color:#475569;text-decoration:none;font-size:11.5px;font-weight:700;line-height:1.15;white-space:nowrap;box-sizing:border-box;scroll-snap-align:center">المكتبة</a><a href="/grammar" style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid #dbeafe;background:#ffffff;color:#475569;text-decoration:none;font-size:11.5px;font-weight:700;line-height:1.15;white-space:nowrap;box-sizing:border-box;scroll-snap-align:center">القواعد</a><a href="/placement" style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid #dbeafe;background:#ffffff;color:#475569;text-decoration:none;font-size:11.5px;font-weight:700;line-height:1.15;white-space:nowrap;box-sizing:border-box;scroll-snap-align:center">تحديد المستوى</a><a href="/review" style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid #dbeafe;background:#ffffff;color:#475569;text-decoration:none;font-size:11.5px;font-weight:700;line-height:1.15;white-space:nowrap;box-sizing:border-box;scroll-snap-align:center">مراجعة النهاردة</a><a href="/mistakes" style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid #dbeafe;background:#ffffff;color:#475569;text-decoration:none;font-size:11.5px;font-weight:700;line-height:1.15;white-space:nowrap;box-sizing:border-box;scroll-snap-align:center">دفتر الغلطات</a><a href="/speak" style="flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:999px;border:1px solid #dbeafe;background:#ffffff;color:#475569;text-decoration:none;font-size:11.5px;font-weight:700;line-height:1.15;white-space:nowrap;box-sizing:border-box;scroll-snap-align:center">تدريب النطق</a></nav></div>
+<style>.fr-mnav-strip::-webkit-scrollbar{display:none;height:0}</style>
+
+<script>try{(function(){var n=document.getElementById("pleoStrip");if(!n)return;var a=n.querySelector("a[aria-current]");if(!a)return;var r=a.getBoundingClientRect(),w=n.getBoundingClientRect();n.scrollLeft=n.scrollLeft+(r.left-w.left)-(w.width-r.width)/2;})();}catch(e){}</script>
+<main>
+  <h1>حسابي</h1>
+  <p class="sub">بياناتك على المنصة. تقدر تعدّل اسمك ورقمك في أي وقت.</p>
+  <div id="load" class="card"><span class="hint">بيجهّز بياناتك...</span></div>
+  <div id="app" style="display:none">
+    <div class="card">
+      <label for="first">الاسم الأول</label>
+      <input id="first" type="text" autocomplete="given-name" maxlength="40" placeholder="محمد" />
+      <label for="last">اسم العيلة</label>
+      <input id="last" type="text" autocomplete="family-name" maxlength="40" placeholder="مصطفى" />
+      <label for="phone">رقم الموبايل</label>
+      <input id="phone" type="tel" dir="ltr" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="+20 10 1234 5678" />
+      <div class="hint">أرقام مصرية بس، زي 01012345678.</div>
+      <label for="email">الإيميل المسجّل</label>
+      <input id="email" type="email" dir="ltr" readonly />
+      <button id="save" type="button">حفظ التعديلات</button>
+      <div id="msg" class="msg"></div>
+    </div>
+    <div class="card">
+      <h2 style="font-size:15px;margin:0 0 8px">تغيير الباسورد</h2>
+      <label for="cur">الباسورد الحالي</label>
+      <input id="cur" type="password" autocomplete="current-password" />
+      <label for="next">الباسورد الجديد</label>
+      <input id="next" type="password" autocomplete="new-password" />
+      <label for="next2">الباسورد الجديد تاني</label>
+      <input id="next2" type="password" autocomplete="new-password" />
+      <div class="hint">8 حروف على الأقل.</div>
+      <button id="pwsave" type="button">غيّر الباسورد</button>
+      <div id="pwmsg" class="msg"></div>
+    </div>
+    <div class="card">
+      <button id="logout" class="ghost" type="button">تسجيل الخروج</button>
+    </div>
+  </div>
+</main>
+<script src="/account.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>التطبيق · Parléo</title>
+<meta name="description" content="ثبّت Parléo على موبايلك: أندرويد وآيفون، ويشتغل أوفلاين." />
+<link rel="manifest" href="/manifest.webmanifest" />
+<meta name="theme-color" content="#1749D8" />
+<link rel="stylesheet" href="/design.css?v=0eeed4034a" />
+<script src="/ds.js?v=0eeed4034a" defer></script>
+<style id="pleo-boot">
+  /* first paint: skeleton only, never the previous design */
+  #root{visibility:hidden;animation:pleoReveal 0s linear 7s forwards}
+  @keyframes pleoReveal{to{visibility:visible}}
+  body:has(.hm) #root,body:has(.ds-lvl) #root,body:has(.ds-vhero) #root{visibility:visible}
+  #pleo-skel{position:fixed;inset:0;z-index:9;background:#f4f6fb;padding:14px 16px;display:flex;flex-direction:column;gap:12px}
+  #pleo-skel i{display:block;border-radius:16px;background:linear-gradient(90deg,#e9eef7 25%,#f4f7fc 37%,#e9eef7 63%);background-size:400% 100%;animation:pleoShimmer 1.3s ease-in-out infinite}
+  #pleo-skel .s-top{height:46px;border-radius:14px}
+  #pleo-skel .s-lvl{height:96px;border-radius:22px}
+  #pleo-skel .s-row{height:64px}
+  #pleo-skel .s-hero{height:150px;border-radius:24px}
+  @keyframes pleoShimmer{0%{background-position:100% 0}100%{background-position:0 0}}
+  body:has(.hm) #pleo-skel,body:has(.ds-lvl) #pleo-skel,body:has(.ds-vhero) #pleo-skel{display:none}
+  #pleo-skel{animation:pleoSkelOut 0s linear 7s forwards}
+  @keyframes pleoSkelOut{to{opacity:0;visibility:hidden}}
+</style>
+</head>
+<body>
+<div id="pleo-demo" dir="rtl" style="position:fixed;top:8px;left:8px;z-index:2147483647;background:#0f172a;color:#fff;font:900 10.5px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;padding:5px 10px;border-radius:99px;box-shadow:0 6px 16px rgba(0,0,0,.28);opacity:.92">نسخة عرض — بدون تسجيل دخول</div>
+
+<div id="pleo-skel" aria-hidden="true"><i class="s-top"></i><i class="s-hero"></i><i class="s-lvl"></i><i class="s-row"></i><i class="s-row"></i><i class="s-row"></i></div>
+
+<main class="fr-main">
+  <header class="fr-hero ds-hero-tight" style="padding:22px">
+    <p class="fr-kicker">التطبيق</p>
+    <h1 class="fr-h1" style="font-size:26px">ثبّت Parléo على موبايلك</h1>
+    <p class="fr-sub" style="font-size:14px">زي أي تطبيق: أيقونة على الشاشة، يفتح على طول، وبيشتغل من غير نت في الدروس اللي فتحتها.</p>
+  </header>
+
+  <section class="fr-section">
+    <div class="fr-card">
+      <h2 class="fr-h2" style="font-size:17px;margin:0 0 8px">أندرويد (Chrome)</h2>
+      <ol style="margin:0;padding-inline-start:18px;color:#52627a;font-size:14px;line-height:1.9">
+        <li>افتح الموقع في Chrome.</li>
+        <li>اضغط زرار «ثبّت التطبيق» فوق، أو من القائمة (⋮) اختار «Install app».</li>
+        <li>أكّد «Install» — هتلاقي أيقونة Parléo على شاشتك.</li>
+      </ol>
+    </div>
+    <div class="fr-card" style="margin-top:12px">
+      <h2 class="fr-h2" style="font-size:17px;margin:0 0 8px">آيفون (Safari)</h2>
+      <ol style="margin:0;padding-inline-start:18px;color:#52627a;font-size:14px;line-height:1.9">
+        <li>افتح الموقع في Safari (مش كروم).</li>
+        <li>اضغط زرار المشاركة (المربع اللي فوقه سهم).</li>
+        <li>اختار «Add to Home Screen» وبعدها «Add».</li>
+      </ol>
+    </div>
+    <div class="fr-card" style="margin-top:12px">
+      <h2 class="fr-h2" style="font-size:17px;margin:0 0 8px">الأوفلاين والتحديثات</h2>
+      <p style="margin:0;color:#52627a;font-size:14px;line-height:1.9">الصفحات بتتحدث أول ما يكون فيه نت، والدروس اللي فتحتها بتفضل متاحة من غير نت. لما ننزل نسخة جديدة، التطبيق بيسحبها لوحده أول ما تفتحه — مش محتاج تمسحه وتثبته تاني.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>
